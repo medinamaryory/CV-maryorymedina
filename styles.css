@@ -1,0 +1,118 @@
+:root {
+    --accent: #540505;        
+    --accent-light: #6a152f;  
+    --text-dark: #383235;     
+    --text-mid: #000000;         
+    --text-light: #000000;       
+    --bg-body: #e3b9e7;      
+    --bg-card: #9a6161;      
+    --border: #6c283a; 
+  }
+body{       
+    Font-family: Arial, Sans-Serif;
+    background-color:rgb(255, 255, 255);
+    margin: 0;
+    padding: 40px 20px;
+    color: var(--text-mid)
+}
+.contenedor_cv {
+background-color: var(--bg-card);
+width: 80%;
+max-width:800%;
+margin:0%;
+padding:40px;
+box-shadow: 0px 4px 8px;
+border-radius: 8px;
+border-top: 5px solid var(--accent);
+
+ }
+
+header {
+    text-align: center;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 28px;
+    margin-bottom: 32px;
+}
+
+.foto-perfil {
+    width: 200px;
+    height: 230px;
+    border-radius: 60%;        
+    object-fit: cover;         
+    border: 3px solid var(--accent);
+    margin-bottom: 14px;
+    display: block;
+    margin-left: auto;          
+    margin-right: auto;
+    }
+
+    header h1 {
+    font-family: 'Lora', serif;
+    color: var(--text-dark);
+    margin: 0 0 6px;           
+    font-size: 34px;
+    letter-spacing: 0.5px;     
+    font-weight: 700;  
+    }
+
+.profesion{
+    font-size: 16px;
+    color: var(--accent-light);
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;  
+    margin: 0 0 12px;
+}
+
+.contacto {
+    margin-top: 10px;
+    font-size: 14px;
+    color: var(--text-light);
+    font-weight: 300;         
+    letter-spacing: 0.3px;
+}   
+section {
+    margin-bottom: 28px;
+}
+section h2 {
+    font-family: 'Lora', serif;
+    font-size: 25px;
+    color: var(--accent);     
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 8px;
+    margin-bottom: 16px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+
+}
+
+section p {
+    font-size: 15px;
+    line-height: 1.75;          
+    color: var(--text-mid);
+    font-weight: 300;
+}
+
+ul {
+    padding-left: 18px;
+    margin: 0;
+}
+
+ul li {
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--text-mid);
+    font-weight: 300;
+    margin-bottom: 4px;
+}
+ul li strong {
+    color: var(--text-dark);
+    font-weight: 600;
+}
+.hoja {
+    background-color: rgb(236, 202, 218);
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 40px;
+    box-shadow: 0 0 20px rgba(0, 0, 0. 2);
+}
